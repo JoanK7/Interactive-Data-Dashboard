@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InsightFlow - Employee Performance Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>InsightFlow Dashboard</h1>
+            <p class="subtitle">Employee Performance Metrics</p>
+        </header>
+
+        <div class="controls">
+            <div class="search-filter-group">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search by name..." 
+                    class="search-input"
+                >
+                <select id="roleFilter" class="role-filter">
+                    <option value="">All Roles</option>
+                    <option value="Developer">Developer</option>
+                    <option value="Designer">Designer</option>
+                    <option value="Project Manager">Project Manager</option>
+                    <option value="QA Engineer">QA Engineer</option>
+                </select>
+            </div>
+            <button id="addEmployeeBtn" class="btn btn-primary">+ Add Employee</button>
+        </div>
+
+        <div id="tableContainer" class="table-container">
+            <!-- Table will be dynamically rendered here -->
+        </div>
+
+        <div id="summarySection" class="summary-section">
+            <!-- Summary stats will be dynamically rendered here -->
+        </div>
+    </div>
+
+    <!-- Modal container (dynamically created) -->
+    <div id="modalContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
